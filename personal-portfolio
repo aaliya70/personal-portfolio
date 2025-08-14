@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shaik Aaliya- Portfolio</title>
+<style>
+body (font-family: Arial, sans-serif; line-height: 1.6; background-color: #f9f9f9; margin: 0; padding: 0; }
+header {background-color: #4a90e2; color: white; text-align: center; padding: 20px 0; }
+header h1 {margin: 0; }
+section { max-width: 800px; margin: 30px auto; padding: 20px; background: white; border-radius: 10px; box-shadow:
+0 4px 10px rgba(0,0,0,0.1); }
+h2 {color: #4a90e2; margin-bottom: 10px; }
+ul, ol {margin-left: 20px; margin-bottom: 20px; }
+a { color: #4a90e2; text-decoration: none; }
+a:hover {text-decoration: underline;}
+</style>
+</head>
+<body>
+<header>
+<h1>Shaik Aaliya</h1>
+</header>
+<section>
+<h2>About Me</h2>
+<p>Hello! I'm Shaik Aaliya, B.Tech CSE (AIML) student passionate about AI, machine learning, and building intelligent, secure, and impactful solutions.web development, and creating innovative software solutions. I enjoy learning new technologies and building projects that solve real-world problems.</p>
+</section>
+<section>
+<h2>Skills and Interests</h2>
+<h3>Skills:</h3>
+<ul>
+<li>Java Programming</li>
+<li>Web Development: HTML, CSS, JavaScript</li>
+<li>AI/ML: Python, NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch</li>
+</ul>
+<h3>Interests:</h3>
+<ol>
+<li>Exploring Al and Machine Learning</li>
+<li>Full-Stack Application Building</li>
+<li>Frontend & Backend Web Development</li>
+<li>Participating in Hackathons and Coding Challenges</li>
+</ol>
+</section>
+<section>
+<h2>Projects</h2>
+<h3>Library management system</h3>
+<p>Library Management System is a simple Java and MySQL-based application that helps manage books, members, and book issuance in a library. It allows librarians to add and view books, register members, issue and return books, and track book availability.</p>
+<a href="https://github.com/aaliya70/librarymanagementsystem.java" target="_blank">View Project on GitHub</a>
+<h3>Video Rental Inventory System</h3>
+<p>Video Rental Inventory System is a Java and MySQL-based application that helps manage video stock, rentals, and returns. It allows users to add new videos, track availability, manage customer rentals, and update inventory records efficiently.</p>
+<a href="https://github.com/aaliya70/wipro_talentnext" target="_blank">View Project on
+GitHub</a>
+<h3>Student Management System</h3>
+<p>This project uses Java JDBC for connecting to a MySQL database and performing CRUD operations.</p>
+<a href="https://github.com/aaliya70/StudentManagementSystem.java" target="_blank">View Project on
+GitHub</a>
+</section>
+<section>
+<h2>Contact Me</h2>
+<p>Email: <a href="mailto:shaikaaliya819@gmail.com">shaikaaliya819@gmail.com</a></p>
+<p>LinkedIn:
+<a
+href="https:www.linkedin.com/in/shaikaaliya"
+target="_blank">linkedin.com/in/Shaik Aaliya</a></p>
+<p>GitHub: <a href="https://github.com/aaliya70" target="_blank">github.com/aaliya70</a></p>
+</section>
+</body>
+</html>
+
+
+
